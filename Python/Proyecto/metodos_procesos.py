@@ -721,3 +721,5 @@ def simular_cola_basica_unidad1(
         "sistema_promedio": float(df["T_Sistema"].mean()),
         "utilizacion_pct": round((tiempo_ocupado / tiempo_total) * 100.0, 2),
     }
+    
+#Métodos de cálculo
